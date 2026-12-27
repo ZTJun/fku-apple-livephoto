@@ -1,4 +1,5 @@
 #!/usr/bin/env swift
+// SPDX-License-Identifier: LicenseRef-NCRL-1.0
 
 import Foundation
 import AVFoundation

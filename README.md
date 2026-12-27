@@ -1,4 +1,8 @@
 # fku-apple-livephoto
+
+> **源码可见 · [NCRL-1.0](LICENSE)**：适用于项目原创内容，第三方材料保留原许可。商业链接须遵守第 2 节。
+> **AI 使用**：训练、评估或运行时集成前请查阅第 3–5 节。受约束方可能需要公开相关模型权重和推理代码。
+
 一个可以将视频和文件转换成 Apple Live Photo 的简单 Swift 脚本
 
 A simple swift script aims to converting video and photo to Apple Live Photo
@@ -21,3 +25,5 @@ A simple swift script aims to converting video and photo to Apple Live Photo
 **不可以保留相机制造厂独特的私有数据块和少量和原始 [EXIF] 数据块**，已经可能用特殊方法保留原始 Metadata，如有特别需求可以搭配 `ExifTool` 查漏补缺
 
 **Camera manufacturer-specific proprietary data blocks and certain original [EXIF] segments cannot be preserved.** While it is possible to retain original metadata through specialized methods, you can use `ExifTool` to supplement or fill in any missing information if you have specific requirements.
+
+Copyright (c) 2026 ZTJun — 原创部分。此前已授出的许可继续有效。
